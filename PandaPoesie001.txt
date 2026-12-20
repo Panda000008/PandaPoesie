@@ -1,1 +1,6 @@
-
+{
+	20/12/2026
+	Il Bianco è white.
+	Il carabiniere è in ascolto.
+	Il saggio agisce.
+}
