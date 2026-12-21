@@ -4,3 +4,10 @@
 	Il carabiniere è in ascolto.
 	Il saggio agisce.
 }
+
+{
+	21/12/2026
+	L'atleta si addestra
+	L'orso si appende
+	Il saggio è zen
+}
